@@ -181,7 +181,7 @@
 
     <!-- Initialize Database -->
     <script>
-        const db = firebase.firestore();
+        const db = (typeof firebase !== 'undefined' && firebase.apps && firebase.apps.length) ? firebase.firestore() : null;
     </script>
 </body>
 </html>

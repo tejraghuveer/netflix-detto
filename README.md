@@ -33,6 +33,14 @@ netflix-clone/
 └── .firebaserc            # Firebase project settings
 ```
 
+## Firebase config (required for login)
+
+The real Firebase config is not committed to this public repo. Create your
+own project at console.firebase.google.com, enable Email/Password sign-in,
+register a Web app, and paste your config into `js/firebase-config.js`
+(replacing the `YOUR_...` placeholders). Without it the site loads in demo
+mode and login shows a setup message.
+
 ## Setup Instructions
 
 ### 1. Clone and Push to GitHub
