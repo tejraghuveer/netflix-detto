@@ -1,0 +1,53 @@
+/* Enhanced styles: dropdown divider, focus states, small screens.
+   Loaded after css/style.css; only adds what the base sheet lacks. */
+
+.dropdown-divider {
+    height: 1px;
+    margin: 6px 0;
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.dropdown a i {
+    width: 18px;
+    margin-right: 8px;
+    text-align: center;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid #e50914;
+    outline-offset: 2px;
+}
+
+.movie-card:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: -2px;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .banner-title {
+        font-size: 2rem;
+    }
+
+    .banner-description {
+        font-size: 0.95rem;
+        max-width: 90%;
+    }
+
+    .login-form {
+        padding: 40px 28px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
